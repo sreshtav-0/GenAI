@@ -1,0 +1,5 @@
+[tool.streamlit.components]
+# ... other component declarations ...
+
+[tool.streamlit.components.v1.streamlit-pdf.pdf_viewer]
+asset_dir = "StreamLit/Assets/"

@@ -1,0 +1,7 @@
+arxiv
+bs4
+langchain
+langchain-community
+pymupdf
+pypdf
+wikipedia
